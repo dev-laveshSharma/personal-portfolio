@@ -1,8 +1,8 @@
 export const personalInfo = {
   name: 'Lavesh Sharma',
   role: 'Operations & Product',
-  email: 'hello@yourname.com',
-  linkedin: 'https://www.linkedin.com/',
+  email: 'contact.laveshsharma@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/lavesh-sharma/',
   github: 'https://github.com/',
   instagram: 'https://www.instagram.com/',
   education: 'B.Tech in Information Technology',

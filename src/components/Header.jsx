@@ -5,7 +5,6 @@ import { personalInfo } from '../data/site'
 
 const links = [
   { to: '/about#intro', label: 'Profile' },
-  { to: '/projects/creator-operations', label: 'Project 01' },
   { to: '/about#curiosities', label: 'Curiosity' },
 ]
 
@@ -28,7 +27,7 @@ function Header() {
     <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="header-inner wrap">
         <Link className="wordmark" to="/" onClick={closeMenu} aria-label={`${personalInfo.name} home`}>
-          <span className="wordmark-mark">N</span>
+          <span className="wordmark-mark">L</span>
           <span>{personalInfo.name}</span>
         </Link>
         <button
